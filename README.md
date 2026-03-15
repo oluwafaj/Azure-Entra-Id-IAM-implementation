@@ -4,7 +4,7 @@ Enterprise-style Identity and Access Management (IAM) implementation using **Mic
 
 This project demonstrates how cloud administrators manage **users, security groups, and access assignments** across multiple administration interfaces in Microsoft Azure.
 
-The goal was to simulate real-world identity governance operations used in enterprise cloud environments.
+This project is a real world identity governance operations used in enterprise cloud environments.
 
 ---
 
